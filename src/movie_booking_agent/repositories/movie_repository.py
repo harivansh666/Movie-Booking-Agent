@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from movie_booking_agent.schemas.movie import Movie
+
 class MovieRepository:
     def __init__(slef, movies: Sequence[Movie]) -> None:
         slef.movies: dict[str, Movie] = { movie.id: movie for movie in movies}

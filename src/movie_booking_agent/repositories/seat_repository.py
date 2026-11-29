@@ -1,7 +1,8 @@
 
+from movie_booking_agent.schemas.showtime import ShowSeat
 from threading import RLock
 from movie_booking_agent.schemas.common import SeatStatus
-from collections.abc import Mapping
+from collections.abc import Mapping, Sequence
 class SeatUnavailableError(Exception):
     def __init__(self, labels: Sequence[str]) -> None:
         self.labels = list(labels)
